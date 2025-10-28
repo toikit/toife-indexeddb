@@ -1,6 +1,6 @@
 {
   "name": "@toife/indexeddb",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plugins use web database",
   "type": "module",
   "main": "dist/index.umd.js",
